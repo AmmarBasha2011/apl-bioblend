@@ -3,7 +3,7 @@
  "package": "bioblend",
  "version": "1.0.0",
  "title": "مكتبة bioblend للغة APL",
- "description": "مكتبة bioblend للغة APL. كلمات عربية للغة APL تلف حزمة bioblend.",
+ "description": "التعامل مع واجهة Galaxy بأسماء عربية: انتظار المهام وأدوات ToolShed.",
  "entry": "bioblend_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
